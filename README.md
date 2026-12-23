@@ -3,6 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1.x-1C3C3C)
 ![Groq](https://img.shields.io/badge/Groq-API-F55036)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-API-4285F4?logo=googlegemini&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 A curated collection of Generative AI notebooks, experiments, and upcoming applications built with Python, LangChain, and modern LLM providers (Groq, Google Gemini, OpenAI, Anthropic, and Hugging Face).
@@ -16,7 +17,8 @@ Generative-AI/
 ├── Apps/                                  # Standalone Generative AI apps (upcoming)
 │   └── README.md
 ├── Notebooks/                             # Hands-on LLM experiments & tutorials
-│   └── 1_QandAChatbot_groq_api.ipynb      # Q&A chatbot powered by Groq & LangChain
+│   ├── 1_QandAChatbot_groq_api.ipynb      # Q&A chatbot powered by Groq & LangChain
+│   └── 2._ChatBot_Using_GroqGemini.ipynb  # Multi-model chatbot comparing Groq & Gemini
 ├── .env.example                           # Environment variable template (no secrets)
 ├── .gitignore
 ├── LICENSE
@@ -31,6 +33,7 @@ Generative-AI/
 | # | Notebook | Description | Provider / Stack |
 |---|----------|-------------|------------------|
 | 1 | [1_QandAChatbot_groq_api.ipynb](Notebooks/1_QandAChatbot_groq_api.ipynb) | Basic Q&A chatbot invoking `openai/gpt-oss-120b` via `ChatGroq`. | LangChain, Groq API, `python-dotenv` |
+| 2 | [2._ChatBot_Using_GroqGemini.ipynb](Notebooks/2._ChatBot_Using_GroqGemini.ipynb) | Multi-model chatbot comparing `openai/gpt-oss-20b` (`ChatGroq`) and `gemini-3.6-flash` (`ChatGoogleGenerativeAI`) with system/user prompts. | LangChain, Groq API, Google Gemini API, `python-dotenv` |
 
 ---
 
@@ -89,9 +92,9 @@ Copy-Item .env.example .env
 
 | Variable | Description | Status |
 |----------|-------------|--------|
-| `GROQ_API_KEY` | API key for Groq models (`ChatGroq`) | Required for Notebook 1 |
+| `GROQ_API_KEY` | API key for Groq models (`ChatGroq`) | Required for Notebooks 1 & 2 |
 | `OPENAI_API_KEY` | API key for OpenAI models | Optional / Upcoming |
-| `GOOGLE_API_KEY` | API key for Google Gemini models | Optional / Upcoming |
+| `GOOGLE_API_KEY` | API key for Google Gemini models (`ChatGoogleGenerativeAI`) | Required for Notebook 2 |
 | `ANTHROPIC_API_KEY` | API key for Anthropic Claude models | Optional / Upcoming |
 | `HUGGINGFACEHUB_API_TOKEN` | Token for Hugging Face Hub | Optional / Upcoming |
 
@@ -99,7 +102,7 @@ Copy-Item .env.example .env
 
 ### 5. Run a notebook
 
-Open `Notebooks/1_QandAChatbot_groq_api.ipynb` in VS Code (with the Jupyter extension) or launch Jupyter:
+Open a notebook in `Notebooks/` (e.g., `1_QandAChatbot_groq_api.ipynb` or `2._ChatBot_Using_GroqGemini.ipynb`) in VS Code (with the Jupyter extension) or launch Jupyter:
 
 ```bash
 jupyter notebook Notebooks/
