@@ -44,3 +44,6 @@ Desktop.ini
 *.log
 tmp/
 temp/
+
+# Large local sample PDFs
+Apps/sterling-accuris-pathology-sample-report-unlocked.pdf

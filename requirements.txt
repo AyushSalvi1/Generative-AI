@@ -3,3 +3,7 @@ langchain-groq
 langchain-google-genai
 python-dotenv
 streamlit
+pydantic
+langchain_community
+langchain_text_splitters
+langchain_pinecone
